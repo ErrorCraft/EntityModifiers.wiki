@@ -44,9 +44,9 @@ Sets the custom name of an entity.
 {
     "function": "minecraft:set_custom_name",
     "name": {
-		"text": "Hello There!",
-		"color": "blue"
-	},
+        "text": "Hello There!",
+        "color": "blue"
+    },
     "visible": true
 }
 ```
