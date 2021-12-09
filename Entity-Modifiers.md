@@ -112,3 +112,19 @@ Sets the invulnerability of an entity.
     "invulnerable": true
 }
 ```
+
+# `minecraft:set_saturation`
+Sets the saturation of a player.
+
+## Properties
+**`saturation`:** A number provider. Specifies the saturation to set.\
+**`add`:** An optional boolean. If `true`, change will be relative to the current saturation.
+
+## Example
+```json
+{
+    "function": "minecraft:set_saturation",
+    "saturation": 5.0,
+    "add": true
+}
+```
