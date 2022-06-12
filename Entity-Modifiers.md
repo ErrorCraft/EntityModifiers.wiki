@@ -113,6 +113,42 @@ Sets the invulnerability of an entity.
 }
 ```
 
+# `minecraft:set_position`
+Sets the position of an entity.
+
+## Properties
+**`potition`:** A position provider. Specifies the position to set.
+
+## Example
+```json
+{
+    "function": "minecraft:set_position",
+    "position": {
+        "type": "minecraft:world",
+        "x": 10.0,
+        "y": 64.0,
+        "z": 150.0
+    }
+}
+```
+
+# `minecraft:set_rotation`
+Sets the rotation of an entity.
+
+## Properties
+**`rotation`:** A rotation provider. Specifies the rotation to set.
+
+## Example
+```json
+{
+    "function": "minecraft:set_rotation",
+    "rotation": {
+        "x": 10.0,
+        "y": 45.0
+    }
+}
+```
+
 # `minecraft:set_saturation`
 Sets the saturation of a player.
 
