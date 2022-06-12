@@ -117,7 +117,7 @@ Sets the invulnerability of an entity.
 Sets the position of an entity.
 
 ## Properties
-**`potition`:** A position provider. Specifies the position to set.
+**`potition`:** A [position provider](https://github.com/ErrorCraft/EntityModifiers/wiki/Extras#position-providers). Specifies the position to set.
 
 ## Example
 ```json
@@ -136,7 +136,7 @@ Sets the position of an entity.
 Sets the rotation of an entity.
 
 ## Properties
-**`rotation`:** A rotation provider. Specifies the rotation to set.
+**`rotation`:** A [rotation provider](https://github.com/ErrorCraft/EntityModifiers/wiki/Extras#rotation-providers). Specifies the rotation to set.
 
 ## Example
 ```json
